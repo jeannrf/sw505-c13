@@ -1,0 +1,13 @@
+************* Module test_calculadora
+tests/test_calculadora.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+tests/test_calculadora.py:3:0: E0401: Unable to import 'src.calculadora' (import-error)
+tests/test_calculadora.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests/test_calculadora.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests/test_calculadora.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests/test_calculadora.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests/test_calculadora.py:24:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests/test_calculadora.py:30:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+-----------------------------------
+Your code has been rated at 2.94/10
+

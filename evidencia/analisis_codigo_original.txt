@@ -1,0 +1,11 @@
+************* Module codigo_original
+evidencia/codigo_original.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+evidencia/codigo_original.py:1:0: C0116: Missing function or method docstring (missing-function-docstring)
+evidencia/codigo_original.py:5:0: C0116: Missing function or method docstring (missing-function-docstring)
+evidencia/codigo_original.py:7:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+
+-----------------------------------
+Your code has been rated at 5.00/10
+
+== flake8 --max-complexity=2
+evidencia/codigo_original.py:5:1: C901 'calcular' is too complex (3)
