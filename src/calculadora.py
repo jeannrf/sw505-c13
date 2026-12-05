@@ -32,6 +32,20 @@ def resta(a: int, b: int) -> int:
     return a - b
 
 
+def multiplica(a: float, b: float) -> float:
+    """
+    Devuelve el producto de dos números.
+
+    Args:
+        a: Primer factor.
+        b: Segundo factor.
+
+    Returns:
+        Resultado de la multiplicación.
+    """
+    return a * b
+
+
 def division(a: float, b: float) -> float:
     """
     Devuelve el cociente de dos números.
