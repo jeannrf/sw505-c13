@@ -29,7 +29,7 @@ def resta(a: int, b: int) -> int:
     Returns:
         Resultado de la resta.
     """
-    return a - b
+    return b - a
 
 
 def multiplica(a: float, b: float) -> float:
