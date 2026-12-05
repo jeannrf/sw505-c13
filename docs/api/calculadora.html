@@ -30,6 +30,9 @@
                     <a class="function" href="#resta">resta</a>
             </li>
             <li>
+                    <a class="function" href="#multiplica">multiplica</a>
+            </li>
+            <li>
                     <a class="function" href="#division">division</a>
             </li>
             <li>
@@ -94,41 +97,55 @@ calculadora    </h1>
 </span><span id="L-32"><a href="#L-32"><span class="linenos">32</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">-</span> <span class="n">b</span>
 </span><span id="L-33"><a href="#L-33"><span class="linenos">33</span></a>
 </span><span id="L-34"><a href="#L-34"><span class="linenos">34</span></a>
-</span><span id="L-35"><a href="#L-35"><span class="linenos">35</span></a><span class="k">def</span><span class="w"> </span><span class="nf">division</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+</span><span id="L-35"><a href="#L-35"><span class="linenos">35</span></a><span class="k">def</span><span class="w"> </span><span class="nf">multiplica</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
 </span><span id="L-36"><a href="#L-36"><span class="linenos">36</span></a><span class="w">    </span><span class="sd">"""</span>
-</span><span id="L-37"><a href="#L-37"><span class="linenos">37</span></a><span class="sd">    Devuelve el cociente de dos números.</span>
+</span><span id="L-37"><a href="#L-37"><span class="linenos">37</span></a><span class="sd">    Devuelve el producto de dos números.</span>
 </span><span id="L-38"><a href="#L-38"><span class="linenos">38</span></a>
 </span><span id="L-39"><a href="#L-39"><span class="linenos">39</span></a><span class="sd">    Args:</span>
-</span><span id="L-40"><a href="#L-40"><span class="linenos">40</span></a><span class="sd">        a: Dividendo.</span>
-</span><span id="L-41"><a href="#L-41"><span class="linenos">41</span></a><span class="sd">        b: Divisor. No puede ser cero.</span>
+</span><span id="L-40"><a href="#L-40"><span class="linenos">40</span></a><span class="sd">        a: Primer factor.</span>
+</span><span id="L-41"><a href="#L-41"><span class="linenos">41</span></a><span class="sd">        b: Segundo factor.</span>
 </span><span id="L-42"><a href="#L-42"><span class="linenos">42</span></a>
 </span><span id="L-43"><a href="#L-43"><span class="linenos">43</span></a><span class="sd">    Returns:</span>
-</span><span id="L-44"><a href="#L-44"><span class="linenos">44</span></a><span class="sd">        Resultado de la división.</span>
-</span><span id="L-45"><a href="#L-45"><span class="linenos">45</span></a>
-</span><span id="L-46"><a href="#L-46"><span class="linenos">46</span></a><span class="sd">    Raises:</span>
-</span><span id="L-47"><a href="#L-47"><span class="linenos">47</span></a><span class="sd">        ValueError: Si el divisor ``b`` es cero.</span>
-</span><span id="L-48"><a href="#L-48"><span class="linenos">48</span></a><span class="sd">    """</span>
-</span><span id="L-49"><a href="#L-49"><span class="linenos">49</span></a>    <span class="k">if</span> <span class="n">b</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-</span><span id="L-50"><a href="#L-50"><span class="linenos">50</span></a>        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"El divisor no puede ser cero."</span><span class="p">)</span>
-</span><span id="L-51"><a href="#L-51"><span class="linenos">51</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span>
+</span><span id="L-44"><a href="#L-44"><span class="linenos">44</span></a><span class="sd">        Resultado de la multiplicación.</span>
+</span><span id="L-45"><a href="#L-45"><span class="linenos">45</span></a><span class="sd">    """</span>
+</span><span id="L-46"><a href="#L-46"><span class="linenos">46</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span>
+</span><span id="L-47"><a href="#L-47"><span class="linenos">47</span></a>
+</span><span id="L-48"><a href="#L-48"><span class="linenos">48</span></a>
+</span><span id="L-49"><a href="#L-49"><span class="linenos">49</span></a><span class="k">def</span><span class="w"> </span><span class="nf">division</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+</span><span id="L-50"><a href="#L-50"><span class="linenos">50</span></a><span class="w">    </span><span class="sd">"""</span>
+</span><span id="L-51"><a href="#L-51"><span class="linenos">51</span></a><span class="sd">    Devuelve el cociente de dos números.</span>
 </span><span id="L-52"><a href="#L-52"><span class="linenos">52</span></a>
-</span><span id="L-53"><a href="#L-53"><span class="linenos">53</span></a>
-</span><span id="L-54"><a href="#L-54"><span class="linenos">54</span></a><span class="k">def</span><span class="w"> </span><span class="nf">calcular</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-</span><span id="L-55"><a href="#L-55"><span class="linenos">55</span></a><span class="w">    </span><span class="sd">"""</span>
-</span><span id="L-56"><a href="#L-56"><span class="linenos">56</span></a><span class="sd">    Transforma un número según su rango.</span>
-</span><span id="L-57"><a href="#L-57"><span class="linenos">57</span></a>
-</span><span id="L-58"><a href="#L-58"><span class="linenos">58</span></a><span class="sd">    Args:</span>
-</span><span id="L-59"><a href="#L-59"><span class="linenos">59</span></a><span class="sd">        x: Número de entrada.</span>
-</span><span id="L-60"><a href="#L-60"><span class="linenos">60</span></a>
-</span><span id="L-61"><a href="#L-61"><span class="linenos">61</span></a><span class="sd">    Returns:</span>
-</span><span id="L-62"><a href="#L-62"><span class="linenos">62</span></a><span class="sd">        0 si ``x`` es menor o igual a 0; ``x * 2`` si es mayor que 10;</span>
-</span><span id="L-63"><a href="#L-63"><span class="linenos">63</span></a><span class="sd">        ``x + 1`` en los demás casos.</span>
-</span><span id="L-64"><a href="#L-64"><span class="linenos">64</span></a><span class="sd">    """</span>
-</span><span id="L-65"><a href="#L-65"><span class="linenos">65</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
-</span><span id="L-66"><a href="#L-66"><span class="linenos">66</span></a>        <span class="k">return</span> <span class="mi">0</span>
-</span><span id="L-67"><a href="#L-67"><span class="linenos">67</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
-</span><span id="L-68"><a href="#L-68"><span class="linenos">68</span></a>        <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
-</span><span id="L-69"><a href="#L-69"><span class="linenos">69</span></a>    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+</span><span id="L-53"><a href="#L-53"><span class="linenos">53</span></a><span class="sd">    Args:</span>
+</span><span id="L-54"><a href="#L-54"><span class="linenos">54</span></a><span class="sd">        a: Dividendo.</span>
+</span><span id="L-55"><a href="#L-55"><span class="linenos">55</span></a><span class="sd">        b: Divisor. No puede ser cero.</span>
+</span><span id="L-56"><a href="#L-56"><span class="linenos">56</span></a>
+</span><span id="L-57"><a href="#L-57"><span class="linenos">57</span></a><span class="sd">    Returns:</span>
+</span><span id="L-58"><a href="#L-58"><span class="linenos">58</span></a><span class="sd">        Resultado de la división.</span>
+</span><span id="L-59"><a href="#L-59"><span class="linenos">59</span></a>
+</span><span id="L-60"><a href="#L-60"><span class="linenos">60</span></a><span class="sd">    Raises:</span>
+</span><span id="L-61"><a href="#L-61"><span class="linenos">61</span></a><span class="sd">        ValueError: Si el divisor ``b`` es cero.</span>
+</span><span id="L-62"><a href="#L-62"><span class="linenos">62</span></a><span class="sd">    """</span>
+</span><span id="L-63"><a href="#L-63"><span class="linenos">63</span></a>    <span class="k">if</span> <span class="n">b</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+</span><span id="L-64"><a href="#L-64"><span class="linenos">64</span></a>        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"El divisor no puede ser cero."</span><span class="p">)</span>
+</span><span id="L-65"><a href="#L-65"><span class="linenos">65</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span>
+</span><span id="L-66"><a href="#L-66"><span class="linenos">66</span></a>
+</span><span id="L-67"><a href="#L-67"><span class="linenos">67</span></a>
+</span><span id="L-68"><a href="#L-68"><span class="linenos">68</span></a><span class="k">def</span><span class="w"> </span><span class="nf">calcular</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+</span><span id="L-69"><a href="#L-69"><span class="linenos">69</span></a><span class="w">    </span><span class="sd">"""</span>
+</span><span id="L-70"><a href="#L-70"><span class="linenos">70</span></a><span class="sd">    Transforma un número según su rango.</span>
+</span><span id="L-71"><a href="#L-71"><span class="linenos">71</span></a>
+</span><span id="L-72"><a href="#L-72"><span class="linenos">72</span></a><span class="sd">    Args:</span>
+</span><span id="L-73"><a href="#L-73"><span class="linenos">73</span></a><span class="sd">        x: Número de entrada.</span>
+</span><span id="L-74"><a href="#L-74"><span class="linenos">74</span></a>
+</span><span id="L-75"><a href="#L-75"><span class="linenos">75</span></a><span class="sd">    Returns:</span>
+</span><span id="L-76"><a href="#L-76"><span class="linenos">76</span></a><span class="sd">        0 si ``x`` es menor o igual a 0; ``x * 2`` si es mayor que 10;</span>
+</span><span id="L-77"><a href="#L-77"><span class="linenos">77</span></a><span class="sd">        ``x + 1`` en los demás casos.</span>
+</span><span id="L-78"><a href="#L-78"><span class="linenos">78</span></a><span class="sd">    """</span>
+</span><span id="L-79"><a href="#L-79"><span class="linenos">79</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+</span><span id="L-80"><a href="#L-80"><span class="linenos">80</span></a>        <span class="k">return</span> <span class="mi">0</span>
+</span><span id="L-81"><a href="#L-81"><span class="linenos">81</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
+</span><span id="L-82"><a href="#L-82"><span class="linenos">82</span></a>        <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
+</span><span id="L-83"><a href="#L-83"><span class="linenos">83</span></a>    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
 </span></pre></div>
 
 
@@ -209,6 +226,44 @@ calculadora    </h1>
 
 
                 </section>
+                <section id="multiplica">
+                            <input id="multiplica-view-source" class="view-source-toggle-state" type="checkbox" aria-hidden="true" tabindex="-1">
+<div class="attr function">
+            
+        <span class="def">def</span>
+        <span class="name">multiplica</span><span class="signature pdoc-code condensed">(<span class="param"><span class="n">a</span><span class="p">:</span> <span class="nb">float</span>, </span><span class="param"><span class="n">b</span><span class="p">:</span> <span class="nb">float</span></span><span class="return-annotation">) -> <span class="nb">float</span>:</span></span>
+
+                <label class="view-source-button" for="multiplica-view-source"><span>View Source</span></label>
+
+    </div>
+    <a class="headerlink" href="#multiplica"></a>
+            <div class="pdoc-code codehilite"><pre><span></span><span id="multiplica-36"><a href="#multiplica-36"><span class="linenos">36</span></a><span class="k">def</span><span class="w"> </span><span class="nf">multiplica</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+</span><span id="multiplica-37"><a href="#multiplica-37"><span class="linenos">37</span></a><span class="w">    </span><span class="sd">"""</span>
+</span><span id="multiplica-38"><a href="#multiplica-38"><span class="linenos">38</span></a><span class="sd">    Devuelve el producto de dos números.</span>
+</span><span id="multiplica-39"><a href="#multiplica-39"><span class="linenos">39</span></a>
+</span><span id="multiplica-40"><a href="#multiplica-40"><span class="linenos">40</span></a><span class="sd">    Args:</span>
+</span><span id="multiplica-41"><a href="#multiplica-41"><span class="linenos">41</span></a><span class="sd">        a: Primer factor.</span>
+</span><span id="multiplica-42"><a href="#multiplica-42"><span class="linenos">42</span></a><span class="sd">        b: Segundo factor.</span>
+</span><span id="multiplica-43"><a href="#multiplica-43"><span class="linenos">43</span></a>
+</span><span id="multiplica-44"><a href="#multiplica-44"><span class="linenos">44</span></a><span class="sd">    Returns:</span>
+</span><span id="multiplica-45"><a href="#multiplica-45"><span class="linenos">45</span></a><span class="sd">        Resultado de la multiplicación.</span>
+</span><span id="multiplica-46"><a href="#multiplica-46"><span class="linenos">46</span></a><span class="sd">    """</span>
+</span><span id="multiplica-47"><a href="#multiplica-47"><span class="linenos">47</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span>
+</span></pre></div>
+
+
+            <div class="docstring"><p>Devuelve el producto de dos números.</p>
+
+<p>Args:
+    a: Primer factor.
+    b: Segundo factor.</p>
+
+<p>Returns:
+    Resultado de la multiplicación.</p>
+</div>
+
+
+                </section>
                 <section id="division">
                             <input id="division-view-source" class="view-source-toggle-state" type="checkbox" aria-hidden="true" tabindex="-1">
 <div class="attr function">
@@ -220,23 +275,23 @@ calculadora    </h1>
 
     </div>
     <a class="headerlink" href="#division"></a>
-            <div class="pdoc-code codehilite"><pre><span></span><span id="division-36"><a href="#division-36"><span class="linenos">36</span></a><span class="k">def</span><span class="w"> </span><span class="nf">division</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-</span><span id="division-37"><a href="#division-37"><span class="linenos">37</span></a><span class="w">    </span><span class="sd">"""</span>
-</span><span id="division-38"><a href="#division-38"><span class="linenos">38</span></a><span class="sd">    Devuelve el cociente de dos números.</span>
-</span><span id="division-39"><a href="#division-39"><span class="linenos">39</span></a>
-</span><span id="division-40"><a href="#division-40"><span class="linenos">40</span></a><span class="sd">    Args:</span>
-</span><span id="division-41"><a href="#division-41"><span class="linenos">41</span></a><span class="sd">        a: Dividendo.</span>
-</span><span id="division-42"><a href="#division-42"><span class="linenos">42</span></a><span class="sd">        b: Divisor. No puede ser cero.</span>
-</span><span id="division-43"><a href="#division-43"><span class="linenos">43</span></a>
-</span><span id="division-44"><a href="#division-44"><span class="linenos">44</span></a><span class="sd">    Returns:</span>
-</span><span id="division-45"><a href="#division-45"><span class="linenos">45</span></a><span class="sd">        Resultado de la división.</span>
-</span><span id="division-46"><a href="#division-46"><span class="linenos">46</span></a>
-</span><span id="division-47"><a href="#division-47"><span class="linenos">47</span></a><span class="sd">    Raises:</span>
-</span><span id="division-48"><a href="#division-48"><span class="linenos">48</span></a><span class="sd">        ValueError: Si el divisor ``b`` es cero.</span>
-</span><span id="division-49"><a href="#division-49"><span class="linenos">49</span></a><span class="sd">    """</span>
-</span><span id="division-50"><a href="#division-50"><span class="linenos">50</span></a>    <span class="k">if</span> <span class="n">b</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-</span><span id="division-51"><a href="#division-51"><span class="linenos">51</span></a>        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"El divisor no puede ser cero."</span><span class="p">)</span>
-</span><span id="division-52"><a href="#division-52"><span class="linenos">52</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span>
+            <div class="pdoc-code codehilite"><pre><span></span><span id="division-50"><a href="#division-50"><span class="linenos">50</span></a><span class="k">def</span><span class="w"> </span><span class="nf">division</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+</span><span id="division-51"><a href="#division-51"><span class="linenos">51</span></a><span class="w">    </span><span class="sd">"""</span>
+</span><span id="division-52"><a href="#division-52"><span class="linenos">52</span></a><span class="sd">    Devuelve el cociente de dos números.</span>
+</span><span id="division-53"><a href="#division-53"><span class="linenos">53</span></a>
+</span><span id="division-54"><a href="#division-54"><span class="linenos">54</span></a><span class="sd">    Args:</span>
+</span><span id="division-55"><a href="#division-55"><span class="linenos">55</span></a><span class="sd">        a: Dividendo.</span>
+</span><span id="division-56"><a href="#division-56"><span class="linenos">56</span></a><span class="sd">        b: Divisor. No puede ser cero.</span>
+</span><span id="division-57"><a href="#division-57"><span class="linenos">57</span></a>
+</span><span id="division-58"><a href="#division-58"><span class="linenos">58</span></a><span class="sd">    Returns:</span>
+</span><span id="division-59"><a href="#division-59"><span class="linenos">59</span></a><span class="sd">        Resultado de la división.</span>
+</span><span id="division-60"><a href="#division-60"><span class="linenos">60</span></a>
+</span><span id="division-61"><a href="#division-61"><span class="linenos">61</span></a><span class="sd">    Raises:</span>
+</span><span id="division-62"><a href="#division-62"><span class="linenos">62</span></a><span class="sd">        ValueError: Si el divisor ``b`` es cero.</span>
+</span><span id="division-63"><a href="#division-63"><span class="linenos">63</span></a><span class="sd">    """</span>
+</span><span id="division-64"><a href="#division-64"><span class="linenos">64</span></a>    <span class="k">if</span> <span class="n">b</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+</span><span id="division-65"><a href="#division-65"><span class="linenos">65</span></a>        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"El divisor no puede ser cero."</span><span class="p">)</span>
+</span><span id="division-66"><a href="#division-66"><span class="linenos">66</span></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">/</span> <span class="n">b</span>
 </span></pre></div>
 
 
@@ -266,22 +321,22 @@ calculadora    </h1>
 
     </div>
     <a class="headerlink" href="#calcular"></a>
-            <div class="pdoc-code codehilite"><pre><span></span><span id="calcular-55"><a href="#calcular-55"><span class="linenos">55</span></a><span class="k">def</span><span class="w"> </span><span class="nf">calcular</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-</span><span id="calcular-56"><a href="#calcular-56"><span class="linenos">56</span></a><span class="w">    </span><span class="sd">"""</span>
-</span><span id="calcular-57"><a href="#calcular-57"><span class="linenos">57</span></a><span class="sd">    Transforma un número según su rango.</span>
-</span><span id="calcular-58"><a href="#calcular-58"><span class="linenos">58</span></a>
-</span><span id="calcular-59"><a href="#calcular-59"><span class="linenos">59</span></a><span class="sd">    Args:</span>
-</span><span id="calcular-60"><a href="#calcular-60"><span class="linenos">60</span></a><span class="sd">        x: Número de entrada.</span>
-</span><span id="calcular-61"><a href="#calcular-61"><span class="linenos">61</span></a>
-</span><span id="calcular-62"><a href="#calcular-62"><span class="linenos">62</span></a><span class="sd">    Returns:</span>
-</span><span id="calcular-63"><a href="#calcular-63"><span class="linenos">63</span></a><span class="sd">        0 si ``x`` es menor o igual a 0; ``x * 2`` si es mayor que 10;</span>
-</span><span id="calcular-64"><a href="#calcular-64"><span class="linenos">64</span></a><span class="sd">        ``x + 1`` en los demás casos.</span>
-</span><span id="calcular-65"><a href="#calcular-65"><span class="linenos">65</span></a><span class="sd">    """</span>
-</span><span id="calcular-66"><a href="#calcular-66"><span class="linenos">66</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
-</span><span id="calcular-67"><a href="#calcular-67"><span class="linenos">67</span></a>        <span class="k">return</span> <span class="mi">0</span>
-</span><span id="calcular-68"><a href="#calcular-68"><span class="linenos">68</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
-</span><span id="calcular-69"><a href="#calcular-69"><span class="linenos">69</span></a>        <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
-</span><span id="calcular-70"><a href="#calcular-70"><span class="linenos">70</span></a>    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
+            <div class="pdoc-code codehilite"><pre><span></span><span id="calcular-69"><a href="#calcular-69"><span class="linenos">69</span></a><span class="k">def</span><span class="w"> </span><span class="nf">calcular</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+</span><span id="calcular-70"><a href="#calcular-70"><span class="linenos">70</span></a><span class="w">    </span><span class="sd">"""</span>
+</span><span id="calcular-71"><a href="#calcular-71"><span class="linenos">71</span></a><span class="sd">    Transforma un número según su rango.</span>
+</span><span id="calcular-72"><a href="#calcular-72"><span class="linenos">72</span></a>
+</span><span id="calcular-73"><a href="#calcular-73"><span class="linenos">73</span></a><span class="sd">    Args:</span>
+</span><span id="calcular-74"><a href="#calcular-74"><span class="linenos">74</span></a><span class="sd">        x: Número de entrada.</span>
+</span><span id="calcular-75"><a href="#calcular-75"><span class="linenos">75</span></a>
+</span><span id="calcular-76"><a href="#calcular-76"><span class="linenos">76</span></a><span class="sd">    Returns:</span>
+</span><span id="calcular-77"><a href="#calcular-77"><span class="linenos">77</span></a><span class="sd">        0 si ``x`` es menor o igual a 0; ``x * 2`` si es mayor que 10;</span>
+</span><span id="calcular-78"><a href="#calcular-78"><span class="linenos">78</span></a><span class="sd">        ``x + 1`` en los demás casos.</span>
+</span><span id="calcular-79"><a href="#calcular-79"><span class="linenos">79</span></a><span class="sd">    """</span>
+</span><span id="calcular-80"><a href="#calcular-80"><span class="linenos">80</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+</span><span id="calcular-81"><a href="#calcular-81"><span class="linenos">81</span></a>        <span class="k">return</span> <span class="mi">0</span>
+</span><span id="calcular-82"><a href="#calcular-82"><span class="linenos">82</span></a>    <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
+</span><span id="calcular-83"><a href="#calcular-83"><span class="linenos">83</span></a>        <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="mi">2</span>
+</span><span id="calcular-84"><a href="#calcular-84"><span class="linenos">84</span></a>    <span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
 </span></pre></div>
 
 
